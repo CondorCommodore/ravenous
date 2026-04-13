@@ -1,3 +1,5 @@
+// App — root component for the Ravenous application.
+// Renders the Vite + React starter page with logo links and an interactive counter.
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
